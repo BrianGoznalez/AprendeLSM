@@ -1,0 +1,3 @@
+Pillow
+firebase-admin
+pyttsx3

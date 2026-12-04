@@ -1,0 +1,15 @@
+# --- SECRETOS: nunca subir ---
+serviceAccountKey.json
+*.json.key
+.env
+
+# --- Se generan solos en cada computadora ---
+__pycache__/
+*.pyc
+venv_camara/
+venv/
+.venv/
+cache_senas/
+cache_avatares/
+practica_camara.log
+respaldo_practica/
